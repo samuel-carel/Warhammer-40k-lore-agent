@@ -1,0 +1,3 @@
+The upstream config.py was intentionally excluded because it contained a credential.
+The archived legacy code is provided for reference, not as the supported application.
+The new application uses local Ollama and does not require Databricks credentials.

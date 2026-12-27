@@ -1,0 +1,42 @@
+{
+  "model": "qwen3.5:4b",
+  "limits": {
+    "max_tool_calls": 4,
+    "max_retries": 1,
+    "max_facts": 12,
+    "timeout_seconds": 120
+  },
+  "metrics": {
+    "baseline": {
+      "scenarios": 20,
+      "task_success_proxy_rate": 0.45,
+      "tool_errors": 0,
+      "unnecessary_actions": 0,
+      "tool_calls": 0
+    },
+    "harness": {
+      "scenarios": 20,
+      "task_success_proxy_rate": 1,
+      "tool_errors": 0,
+      "unnecessary_actions": 0,
+      "tool_calls": 18
+    }
+  },
+  "note": "Heuristic status and term checks, not factual correctness; inspect raw outputs and traces.",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "environment": {
+    "python": "3.11.0",
+    "langgraph": "1.0.10",
+    "langchain_ollama": "1.0.1",
+    "model_options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 500,
+      "reasoning": false
+    },
+    "scenario_sha256": "8f2cae04902f6332d38726da85dbf5c75fa27691610caa793d3780791824bfcb",
+    "graph_sha256": "8bf2649079fd5c544e3474026f3a07a5e2a9a1076e6e93aa2986dbd3267149d3",
+    "mapping_sha256": "18085823adba188570bd484684e871c63dd7bc35bbe005e070f546294d4d15f9",
+    "relations_sha256": "2403c188d50aa5bfd13f0296ed52308c734bcdb3798f4e7409741d997585222a"
+  }
+}

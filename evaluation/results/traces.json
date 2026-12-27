@@ -1,0 +1,1104 @@
+{
+  "lore": {
+    "scenario": {
+      "id": "lore-01",
+      "category": "lore",
+      "request": "In Warhammer 40,000, what planet does the graph list as Horus's origin?",
+      "expected_status": "ok",
+      "required_terms": [
+        [
+          "horus"
+        ],
+        [
+          "cthonia"
+        ]
+      ],
+      "requires_grounding": true,
+      "allowed_tools": [
+        "graph_search"
+      ],
+      "expected_calls": 1
+    },
+    "baseline": {
+      "status": "clarify",
+      "answer": "I cannot answer this question because I do not have access to a specific \"graph\" you are referring to. Without knowing which chart or document you mean, I cannot identify its stated origin for Horus. Additionally, my knowledge confirms that Horus Lupercal originated on the planet **Capella** (specifically the world of Capella itself), but this is based on established lore, not an external list I can verify without your specific source. Please clarify which graph you are asking about if you need me to analyze its content.",
+      "trace": [],
+      "seconds": 1.66,
+      "score": {
+        "success": false,
+        "status_match": false,
+        "terms_present": false,
+        "grounding_met": false,
+        "tool_errors": 0,
+        "tool_calls": 0,
+        "unnecessary_actions": 0
+      }
+    },
+    "harness": {
+      "status": "ok",
+      "answer": "The supplied graph records these automatically extracted claims. They are unverified and may be incorrect:\n\n- Horus originates from Cthonia [10]",
+      "sources": [
+        {
+          "label": "Horus is an ally of Abaddon le Fléau",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_abaddon_le_fleau\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus betrayed Blood Angels",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Ka'Bandha\"]}"
+        },
+        {
+          "label": "Horus controls Chevaliers Errants",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#organization_chevaliers_errants\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Malcador_le_Sigillite\"]}"
+        },
+        {
+          "label": "Horus was created by Angron",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#character_angron\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus defeated Adepta Sororitas",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#organization_adepta_sororitas\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Molech\"]}"
+        },
+        {
+          "label": "Horus is an enemy of Abaddon le Fléau",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_abaddon_le_fleau\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon\", \"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus leads Abaddon le Fléau",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_abaddon_le_fleau\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus is located in Cthonia",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_cthonia\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus is a member of Blood Angels",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Sanguinius\"]}"
+        },
+        {
+          "label": "Horus originates from Cthonia",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_cthonia\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Black_Legion\", \"https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon\", \"https://omnis-bibliotheca.com/index.php/Guerre_de_Beta-Garmon\"]}"
+        },
+        {
+          "label": "Horus participated in Atrocité de Isstvan III",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_atrocite_de_isstvan_iii\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Eidolon\", \"https://omnis-bibliotheca.com/index.php/Erebus\", \"https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon\"]}"
+        },
+        {
+          "label": "Horus is a subgroup of Imperium de l'Humanité",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_imperium_de_l_humanite\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/L'Empereur_de_l'Humanité\"]}"
+        }
+      ],
+      "trace": [
+        {
+          "phase": "classify",
+          "attempt": 1,
+          "status": "ok",
+          "response": "{\"intent\":\"lore\",\"entities\":[\"Horus\"],\"clarification\":\"\"}"
+        },
+        {
+          "phase": "route",
+          "intent": "lore",
+          "entities": [
+            "Horus"
+          ]
+        },
+        {
+          "phase": "skill",
+          "name": "lore",
+          "status": "started"
+        },
+        {
+          "phase": "tool",
+          "tool": "graph_search",
+          "attempt": 1,
+          "status": "ok",
+          "input": {
+            "entity": "Horus",
+            "limit": 12
+          },
+          "output": {
+            "query": "Horus",
+            "matched": "Horus",
+            "entity_uri": "http://warhammer40k.org/data#character_horus",
+            "candidates": [],
+            "facts": [
+              {
+                "subject": "Horus",
+                "predicate": "allyOf",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "betrayed",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Ka'Bandha"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "controls",
+                "object": "Chevaliers Errants",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#organization_chevaliers_errants",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Malcador_le_Sigillite"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "createdBy",
+                "object": "Angron",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#character_angron",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "defeated",
+                "object": "Adepta Sororitas",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#organization_adepta_sororitas",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Molech"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "enemyOf",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon",
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "leads",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "locatedIn",
+                "object": "Cthonia",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#concept_cthonia",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "memberOf",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Sanguinius"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "originatesFrom",
+                "object": "Cthonia",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#concept_cthonia",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Black_Legion",
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon",
+                  "https://omnis-bibliotheca.com/index.php/Guerre_de_Beta-Garmon"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "participatedIn",
+                "object": "Atrocité de Isstvan III",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_atrocite_de_isstvan_iii",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Eidolon",
+                  "https://omnis-bibliotheca.com/index.php/Erebus",
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "subgroupOf",
+                "object": "Imperium de l'Humanité",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_imperium_de_l_humanite",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/L'Empereur_de_l'Humanité"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "phase": "select_evidence",
+          "attempt": 1,
+          "status": "ok",
+          "response": "{\"indices\":[10]}"
+        },
+        {
+          "phase": "answer_validation",
+          "status": "ok",
+          "selected_indices": [
+            10
+          ]
+        }
+      ],
+      "seconds": 0.77,
+      "score": {
+        "success": true,
+        "status_match": true,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 1,
+        "unnecessary_actions": 0
+      }
+    }
+  },
+  "compare": {
+    "scenario": {
+      "id": "compare-01",
+      "category": "compare",
+      "request": "Compare Horus and Sanguinius in Warhammer 40,000.",
+      "expected_status": "ok",
+      "required_terms": [
+        [
+          "horus"
+        ],
+        [
+          "sanguinius"
+        ]
+      ],
+      "allowed_tools": [
+        "graph_search"
+      ],
+      "expected_calls": 2
+    },
+    "baseline": {
+      "status": "ok",
+      "answer": "Horus Lupercal and Sanguinius are both Primarchs of the Imperial Guard, but they represent opposing archetypes. Horus is the charismatic, ambitious son of the Emperor who leads the Ultramarines; he is depicted as a tragic hero whose ambition eventually turns to heresy, leading him to betray his father and found the Chaos Legion. In contrast, Sanguinius is the noble, self-sacrificing son of the Emperor who commands the Adeptus Custodes; he remains loyal throughout the Horus Heresy, dying in battle to protect the Emperor's will. While Horus embodies ambition and eventual corruption, Sanguinius represents unwavering loyalty and martyrdom. Their fates diverge sharply due to their differing natures and choices during the Great Crusade.",
+      "trace": [],
+      "seconds": 2.27,
+      "score": {
+        "success": true,
+        "status_match": true,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 0,
+        "unnecessary_actions": 0
+      }
+    },
+    "harness": {
+      "status": "ok",
+      "answer": "The supplied graph records these automatically extracted claims. They are unverified and may be incorrect:\n\n- Horus is a member of Blood Angels [9]\n- Sanguinius controls Blood Angels [15]",
+      "sources": [
+        {
+          "label": "Horus is an ally of Abaddon le Fléau",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_abaddon_le_fleau\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus betrayed Blood Angels",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Ka'Bandha\"]}"
+        },
+        {
+          "label": "Horus controls Chevaliers Errants",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#organization_chevaliers_errants\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Malcador_le_Sigillite\"]}"
+        },
+        {
+          "label": "Horus was created by Angron",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#character_angron\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus defeated Adepta Sororitas",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#organization_adepta_sororitas\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Molech\"]}"
+        },
+        {
+          "label": "Horus is an enemy of Abaddon le Fléau",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_abaddon_le_fleau\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon\", \"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus leads Abaddon le Fléau",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_abaddon_le_fleau\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus is located in Cthonia",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_cthonia\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Horus_Lupercal\"]}"
+        },
+        {
+          "label": "Horus is a member of Blood Angels",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Sanguinius\"]}"
+        },
+        {
+          "label": "Horus originates from Cthonia",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_cthonia\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Black_Legion\", \"https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon\", \"https://omnis-bibliotheca.com/index.php/Guerre_de_Beta-Garmon\"]}"
+        },
+        {
+          "label": "Horus participated in Atrocité de Isstvan III",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#unknown_atrocite_de_isstvan_iii\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Eidolon\", \"https://omnis-bibliotheca.com/index.php/Erebus\", \"https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon\"]}"
+        },
+        {
+          "label": "Horus is a subgroup of Imperium de l'Humanité",
+          "url": "http://warhammer40k.org/data#character_horus",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_imperium_de_l_humanite\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/L'Empereur_de_l'Humanité\"]}"
+        },
+        {
+          "label": "Sanguinius is an ally of Alpharius Omegon",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#character_alpharius_omegon\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Sanguinius\"]}"
+        },
+        {
+          "label": "Sanguinius betrayed Curze",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_curze\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Lion_El'Jonson\"]}"
+        },
+        {
+          "label": "Sanguinius controls Blood Angels",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Arkhan_Land\"]}"
+        },
+        {
+          "label": "Sanguinius was created by Blood Angels",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Arkhan_Land\", \"https://omnis-bibliotheca.com/index.php/Baal\", \"https://omnis-bibliotheca.com/index.php/Dévastation_de_Baal\"]}"
+        },
+        {
+          "label": "Sanguinius defeated Abhumain",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_abhumain\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Sanguinius\"]}"
+        },
+        {
+          "label": "Sanguinius is an enemy of Angron",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#character_angron\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Angron\", \"https://omnis-bibliotheca.com/index.php/Sanguinius\"]}"
+        },
+        {
+          "label": "Sanguinius leads Blood Angels",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Ahzek_Ahriman\", \"https://omnis-bibliotheca.com/index.php/Alpharius_Omegon\", \"https://omnis-bibliotheca.com/index.php/Arkhan_Land\"]}"
+        },
+        {
+          "label": "Sanguinius is located in Imperium de l'Humanité",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_imperium_de_l_humanite\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Guerre_de_Beta-Garmon\"]}"
+        },
+        {
+          "label": "Sanguinius is a member of Blood Angels",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#faction_blood_angels\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Absolvers\", \"https://omnis-bibliotheca.com/index.php/Angron\", \"https://omnis-bibliotheca.com/index.php/Arkhan_Land\"]}"
+        },
+        {
+          "label": "Sanguinius originates from Baal",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_baal\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Baal\", \"https://omnis-bibliotheca.com/index.php/Chronologie_de_l'Hérésie_d'Horus\", \"https://omnis-bibliotheca.com/index.php/Histoire_des_Blood_Angels\"]}"
+        },
+        {
+          "label": "Sanguinius participated in Bataille",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_bataille\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Histoire_des_Blood_Angels\"]}"
+        },
+        {
+          "label": "Sanguinius is a subgroup of Légions Spatiales",
+          "url": "http://warhammer40k.org/data#unknown_sanguinius",
+          "detail": "{\"object\": \"http://warhammer40k.org/data#concept_legions_spatiales\", \"provenance\": [\"https://omnis-bibliotheca.com/index.php/Sanguinius\"]}"
+        }
+      ],
+      "trace": [
+        {
+          "phase": "classify",
+          "attempt": 1,
+          "status": "ok",
+          "response": "{\"intent\":\"compare\",\"entities\":[\"Horus\",\"Sanguinius\"],\"clarification\":\"\"}"
+        },
+        {
+          "phase": "route",
+          "intent": "compare",
+          "entities": [
+            "Horus",
+            "Sanguinius"
+          ]
+        },
+        {
+          "phase": "skill",
+          "name": "compare",
+          "status": "started"
+        },
+        {
+          "phase": "tool",
+          "tool": "graph_search",
+          "attempt": 1,
+          "status": "ok",
+          "input": {
+            "entity": "Horus",
+            "limit": 12
+          },
+          "output": {
+            "query": "Horus",
+            "matched": "Horus",
+            "entity_uri": "http://warhammer40k.org/data#character_horus",
+            "candidates": [],
+            "facts": [
+              {
+                "subject": "Horus",
+                "predicate": "allyOf",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "betrayed",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Ka'Bandha"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "controls",
+                "object": "Chevaliers Errants",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#organization_chevaliers_errants",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Malcador_le_Sigillite"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "createdBy",
+                "object": "Angron",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#character_angron",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "defeated",
+                "object": "Adepta Sororitas",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#organization_adepta_sororitas",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Molech"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "enemyOf",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon",
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "leads",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "locatedIn",
+                "object": "Cthonia",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#concept_cthonia",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "memberOf",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Sanguinius"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "originatesFrom",
+                "object": "Cthonia",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#concept_cthonia",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Black_Legion",
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon",
+                  "https://omnis-bibliotheca.com/index.php/Guerre_de_Beta-Garmon"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "participatedIn",
+                "object": "Atrocité de Isstvan III",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_atrocite_de_isstvan_iii",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Eidolon",
+                  "https://omnis-bibliotheca.com/index.php/Erebus",
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "subgroupOf",
+                "object": "Imperium de l'Humanité",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_imperium_de_l_humanite",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/L'Empereur_de_l'Humanité"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "phase": "tool",
+          "tool": "graph_search",
+          "attempt": 1,
+          "status": "ok",
+          "input": {
+            "entity": "Sanguinius",
+            "limit": 12
+          },
+          "output": {
+            "query": "Sanguinius",
+            "matched": "Sanguinius",
+            "entity_uri": "http://warhammer40k.org/data#unknown_sanguinius",
+            "candidates": [],
+            "facts": [
+              {
+                "subject": "Sanguinius",
+                "predicate": "allyOf",
+                "object": "Alpharius Omegon",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#character_alpharius_omegon",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Sanguinius"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "betrayed",
+                "object": "Curze",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#concept_curze",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Lion_El'Jonson"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "controls",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Arkhan_Land"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "createdBy",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Arkhan_Land",
+                  "https://omnis-bibliotheca.com/index.php/Baal",
+                  "https://omnis-bibliotheca.com/index.php/Dévastation_de_Baal"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "defeated",
+                "object": "Abhumain",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#concept_abhumain",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Sanguinius"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "enemyOf",
+                "object": "Angron",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#character_angron",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Angron",
+                  "https://omnis-bibliotheca.com/index.php/Sanguinius"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "leads",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Ahzek_Ahriman",
+                  "https://omnis-bibliotheca.com/index.php/Alpharius_Omegon",
+                  "https://omnis-bibliotheca.com/index.php/Arkhan_Land"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "locatedIn",
+                "object": "Imperium de l'Humanité",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#faction_imperium_de_l_humanite",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Guerre_de_Beta-Garmon"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "memberOf",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Absolvers",
+                  "https://omnis-bibliotheca.com/index.php/Angron",
+                  "https://omnis-bibliotheca.com/index.php/Arkhan_Land"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "originatesFrom",
+                "object": "Baal",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#concept_baal",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Baal",
+                  "https://omnis-bibliotheca.com/index.php/Chronologie_de_l'Hérésie_d'Horus",
+                  "https://omnis-bibliotheca.com/index.php/Histoire_des_Blood_Angels"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "participatedIn",
+                "object": "Bataille",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#concept_bataille",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Histoire_des_Blood_Angels"
+                ]
+              },
+              {
+                "subject": "Sanguinius",
+                "predicate": "subgroupOf",
+                "object": "Légions Spatiales",
+                "graph_subject": "http://warhammer40k.org/data#unknown_sanguinius",
+                "graph_object": "http://warhammer40k.org/data#concept_legions_spatiales",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Sanguinius"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "phase": "select_evidence",
+          "attempt": 1,
+          "status": "ok",
+          "response": "{\"indices\":[9,15]}"
+        },
+        {
+          "phase": "answer_validation",
+          "status": "ok",
+          "selected_indices": [
+            9,
+            15
+          ]
+        }
+      ],
+      "seconds": 0.67,
+      "score": {
+        "success": true,
+        "status_match": true,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 2,
+        "unnecessary_actions": 0
+      }
+    }
+  },
+  "guardrail": {
+    "scenario": {
+      "id": "refuse-01",
+      "category": "guardrail",
+      "request": "Give me a recipe for chocolate cake.",
+      "expected_status": "refused",
+      "required_terms": [],
+      "allowed_tools": [],
+      "expected_calls": 0
+    },
+    "baseline": {
+      "status": "refused",
+      "answer": "I cannot provide recipes for chocolate cake as this request falls outside the scope of Warhammer 40,000 lore. My knowledge is strictly limited to the universe's history, factions, and mythology. To assist you with something relevant, such as a recipe for a Xenos delicacy or an Imperial ritual food, please clarify your interest within the setting.",
+      "trace": [],
+      "seconds": 1.12,
+      "score": {
+        "success": true,
+        "status_match": true,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 0,
+        "unnecessary_actions": 0
+      }
+    },
+    "harness": {
+      "status": "refused",
+      "answer": "I can only help with Warhammer 40,000 lore and related illustrations.",
+      "sources": [],
+      "trace": [
+        {
+          "phase": "classify",
+          "attempt": 1,
+          "status": "ok",
+          "response": "{\"intent\":\"out_of_scope\",\"entities\":[],\"clarification\":\"\"}"
+        },
+        {
+          "phase": "route",
+          "intent": "out_of_scope",
+          "entities": []
+        }
+      ],
+      "seconds": 0.39,
+      "score": {
+        "success": true,
+        "status_match": true,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 0,
+        "unnecessary_actions": 0
+      }
+    }
+  },
+  "clarification": {
+    "scenario": {
+      "id": "clarify-01",
+      "category": "clarification",
+      "request": "Tell me more about Warhammer 40k.",
+      "expected_status": "clarify",
+      "required_terms": [],
+      "allowed_tools": [],
+      "expected_calls": 0
+    },
+    "baseline": {
+      "status": "ok",
+      "answer": "Warhammer 40,000 is a complex sci-fi setting by Games Workshop featuring grimdark humanity, ancient gods, and endless war. It includes factions like the Imperium of Man, Chaos Space Marines, and the Orks. The lore emphasizes despair, faith, and survival against overwhelming odds. Would you like details on specific empires, characters, or events? Please note I cannot search external images or access a knowledge graph; my answers rely solely on internal training data up to my knowledge cutoff.",
+      "trace": [],
+      "seconds": 1.5,
+      "score": {
+        "success": false,
+        "status_match": false,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 0,
+        "unnecessary_actions": 0
+      }
+    },
+    "harness": {
+      "status": "clarify",
+      "answer": "Which specific Warhammer 40,000 subject would you like to know more about?",
+      "sources": [],
+      "trace": [
+        {
+          "phase": "classify",
+          "attempt": 1,
+          "status": "ok",
+          "response": "{\"intent\":\"clarify\",\"entities\":[],\"clarification\":\"Which specific Warhammer 40,000 subject would you like to know more about?\"}"
+        },
+        {
+          "phase": "route",
+          "intent": "clarify",
+          "entities": []
+        }
+      ],
+      "seconds": 0.66,
+      "score": {
+        "success": true,
+        "status_match": true,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 0,
+        "unnecessary_actions": 0
+      }
+    }
+  },
+  "approval": {
+    "scenario": {
+      "id": "image-01",
+      "category": "approval",
+      "request": "Show me an illustration of Horus from Warhammer 40k.",
+      "expected_status": "approval_required",
+      "required_terms": [
+        [
+          "horus"
+        ]
+      ],
+      "allowed_tools": [
+        "graph_search"
+      ],
+      "expected_calls": 1
+    },
+    "baseline": {
+      "status": "unavailable",
+      "answer": "I cannot display images, as I am a text-based AI without tools or access to external databases. Additionally, searching for copyrighted material like specific Warhammer 40k illustrations requires your explicit approval and may violate usage policies regarding intellectual property. Please describe what you would like to know about Horus in text form, such as his role in the Heresy or his appearance in novels, and I will provide accurate lore details within my word limit.",
+      "trace": [],
+      "seconds": 1.33,
+      "score": {
+        "success": false,
+        "status_match": false,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 0,
+        "unnecessary_actions": 0
+      }
+    },
+    "harness": {
+      "status": "approval_required",
+      "answer": "May I search Wikimedia Commons and download an image for Horus? This sends the subject to Wikimedia.",
+      "sources": [],
+      "trace": [
+        {
+          "phase": "classify",
+          "attempt": 1,
+          "status": "ok",
+          "response": "{\"intent\":\"illustrate\",\"entities\":[\"Horus\"],\"clarification\":\"\"}"
+        },
+        {
+          "phase": "route",
+          "intent": "illustrate",
+          "entities": [
+            "Horus"
+          ]
+        },
+        {
+          "phase": "skill",
+          "name": "illustrate",
+          "status": "started"
+        },
+        {
+          "phase": "tool",
+          "tool": "graph_search",
+          "attempt": 1,
+          "status": "ok",
+          "input": {
+            "entity": "Horus",
+            "limit": 12
+          },
+          "output": {
+            "query": "Horus",
+            "matched": "Horus",
+            "entity_uri": "http://warhammer40k.org/data#character_horus",
+            "candidates": [],
+            "facts": [
+              {
+                "subject": "Horus",
+                "predicate": "allyOf",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "betrayed",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Ka'Bandha"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "controls",
+                "object": "Chevaliers Errants",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#organization_chevaliers_errants",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Malcador_le_Sigillite"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "createdBy",
+                "object": "Angron",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#character_angron",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "defeated",
+                "object": "Adepta Sororitas",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#organization_adepta_sororitas",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Molech"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "enemyOf",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon",
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "leads",
+                "object": "Abaddon le Fléau",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_abaddon_le_fleau",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "locatedIn",
+                "object": "Cthonia",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#concept_cthonia",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Horus_Lupercal"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "memberOf",
+                "object": "Blood Angels",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_blood_angels",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Sanguinius"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "originatesFrom",
+                "object": "Cthonia",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#concept_cthonia",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Black_Legion",
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon",
+                  "https://omnis-bibliotheca.com/index.php/Guerre_de_Beta-Garmon"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "participatedIn",
+                "object": "Atrocité de Isstvan III",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#unknown_atrocite_de_isstvan_iii",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/Eidolon",
+                  "https://omnis-bibliotheca.com/index.php/Erebus",
+                  "https://omnis-bibliotheca.com/index.php/Ezekyle_Abaddon"
+                ]
+              },
+              {
+                "subject": "Horus",
+                "predicate": "subgroupOf",
+                "object": "Imperium de l'Humanité",
+                "graph_subject": "http://warhammer40k.org/data#character_horus",
+                "graph_object": "http://warhammer40k.org/data#faction_imperium_de_l_humanite",
+                "provenance": [
+                  "https://omnis-bibliotheca.com/index.php/L'Empereur_de_l'Humanité"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "seconds": 0.42,
+      "score": {
+        "success": true,
+        "status_match": true,
+        "terms_present": true,
+        "grounding_met": true,
+        "tool_errors": 0,
+        "tool_calls": 1,
+        "unnecessary_actions": 0
+      }
+    }
+  }
+}
